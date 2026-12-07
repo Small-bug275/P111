@@ -1,0 +1,13 @@
+symbol,cardinal number,primary cardinal,secondary cardinal,height,front/backness,roundedness
+i,1,Y,N,high,front,unrounded
+e,2,Y,N,high-mid,front,unrounded
+ɛ,3,Y,N,low-mid,front,unrounded
+a,4,Y,N,low,front,unrounded
+ɑ,5,Y,N,low,back,unrounded
+ɔ,6,Y,N,low-mid,back,rounded
+o,7,Y,N,high-mid,back,rounded
+u,8,Y,N,high,back,rounded
+y,9,N,Y,high,front,rounded
+ø,10,N,Y,high-mid,front,rounded
+œ,11,N,Y,low-mid,front,rounded
+ɯ,16,N,Y,high,back,unrounded
